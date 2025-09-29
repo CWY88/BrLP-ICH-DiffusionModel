@@ -1,0 +1,12 @@
+﻿subject_id,image_uid,split,sex,age,months_to_screening,diagnosis,last_diagnosis,image_path,segm_path,latent_path,hematoma
+ZQRM478003,ZQRM478003-1,train,1,86,1,1,1,ae_update\images\ZQRM478003-1.nii.gz,ae_update\labels\ZQRM478003-1_ih.nii.gz,ae_update\images\ZQRM478003-1_latent.npz,0.017554417
+ZQRM478003,ZQRM478003-2,train,1,86,2,1,1,ae_update\images\ZQRM478003-2.nii.gz,ae_update\labels\ZQRM478003-2_ih.nii.gz,ae_update\images\ZQRM478003-2_latent.npz,0.021165022
+ZQRM478004,ZQRM478004-1,test,0,49,1,1,1,ae_update\images\ZQRM478004-1.nii.gz,ae_update\labels\ZQRM478004-1_ih.nii.gz,ae_update\images\ZQRM478004-1_latent.npz,0.1232763660121729
+ZQRM478004,ZQRM478004-2,test,0,49,2,1,1,ae_update\images\ZQRM478004-2.nii.gz,ae_update\labels\ZQRM478004-2_ih.nii.gz,ae_update\images\ZQRM478004-2_latent.npz,0.1605859495890788
+ZQRM478748,ZQRM478748-1,train,0,46,1,1,1,ae_update\images\ZQRM478748-1.nii.gz,ae_update\labels\ZQRM478748-1_ih.nii.gz,ae_update\images\ZQRM478748-1_latent.npz,0.1894364017743544
+ZQRM478748,ZQRM478748-2,train,0,46,2,1,1,ae_update\images\ZQRM478748-2.nii.gz,ae_update\labels\ZQRM478748-2_ih.nii.gz,ae_update\images\ZQRM478748-2_latent.npz,0.001237922
+ZQRM478748,ZQRM478748-3,train,0,46,3,1,1,ae_update\images\ZQRM478748-3.nii.gz,ae_update\labels\ZQRM478748-3_ih.nii.gz,ae_update\images\ZQRM478748-3_latent.npz,0.2872322134727141
+ZQRM478921,ZQRM478921-1,valid,1,58,1,1,1,ae_update\images\ZQRM478921-1.nii.gz,ae_update\labels\ZQRM478921-1_ih.nii.gz,ae_update\images\ZQRM478921-1_latent.npz,0.030243114
+ZQRM478921,ZQRM478921-2,valid,1,58,2,1,1,ae_update\images\ZQRM478921-2.nii.gz,ae_update\labels\ZQRM478921-2_ih.nii.gz,ae_update\images\ZQRM478921-2_latent.npz,0.033939686
+ZQRM478971,ZQRM478971-2,train,0,65,2,1,1,ae_update\images\ZQRM478971-2.nii.gz,ae_update\labels\ZQRM478971-2_ih.nii.gz,ae_update\images\ZQRM478971-2_latent.npz,0.086946804
+ZQRM478971,ZQRM478971-1,train,0,65,1,1,1,ae_update\images\ZQRM478971-1.nii.gz,ae_update\labels\ZQRM478971-1_ih.nii.gz,ae_update\images\ZQRM478971-1_latent.npz,0.087411024
