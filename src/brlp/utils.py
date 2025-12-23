@@ -97,12 +97,13 @@ def to_mni_space_1p5mm_trick(x: torch.Tensor, mni1p5_dim: tuple = const.INPUT_SH
     return resizer(x)
 
 
-def tb_display_reconstruction(writer, step, image, recon):
+def tb_display_reconstruction(writer, step, tag, epoch, image, recon):
     """
     Display reconstruction in TensorBoard during AE training.
     """
     plt.style.use('dark_background')
-    _, ax = plt.subplots(ncols=3, nrows=2, figsize=(7, 5))
+    fig, ax = plt.subplots(ncols=3, nrows=2, figsize=(7, 5))
+    fig.suptitle(f'Epoch: {epoch}', fontsize=16, color='yellow')
     for _ax in ax.flatten(): _ax.set_axis_off()
 
     if len(image.shape) == 4: image = image.squeeze(0) 
@@ -119,7 +120,7 @@ def tb_display_reconstruction(writer, step, image, recon):
     ax[1, 2].imshow(recon[:, :, recon.shape[2] // 2], cmap='gray')
 
     plt.tight_layout()
-    writer.add_figure('Reconstruction', plt.gcf(), global_step=step)
+    writer.add_figure(tag, plt.gcf(), global_step=step)
 
     
 def tb_display_generation(writer, step, tag, image):
